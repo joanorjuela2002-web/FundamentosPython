@@ -1,0 +1,46 @@
+# PROBLEMA 4: VIDEOTECA DIGITAL
+
+# 1. Crear la matriz con la informacion de las peliculas
+
+Videoteca = [
+    ["Piratas del Caribe6", 2024, 7, "Aventura"],
+    ["Dune", 2023, 8, "Ciencia ficcion"],
+    ["Matrix", 1999, 8, "Ciencia ficcion"],
+    ["Blade Runner 2049", 2017, 8, "Ciencia ficcion"],
+    ["La era de hielo 6", 2022, 5, "Animacion"],
+    ["Titanic", 1997, 9, "Romance"],
+    ["Venom3", 2024, 6, "Accion"],
+    ["Terrifier 2", 2024, 5, "Terror"],
+    ["Openheimer", 2023, 10, "Drama"],
+    ["El Señor de los Anillos", 2001, 7, "Fantasia"],
+    ["Super Mario Bros", 2023, 7, "Animacion"],
+    ["Joker", 2019, 9, "Drama"],
+    ["Avatar", 2009, 8, "Ciencia ficcion"],
+]
+# 2. Definir la calificacion minima y el año limite para considerar una pelicula como popular y actual
+Calificacion = 8
+Año_limite = 2017
+
+# 3. crear funcion para contar las peliculas 
+
+def contar_titulos(matriz, calificacion, año):
+    contador = 0
+
+    # Recorrer cada pelicula de la matriz
+    for pelicula in matriz:
+
+        # Verificar las dos condiciones simultaneamente
+        if pelicula[2] >= calificacion and pelicula[1] >= año:
+
+            contador += 1
+
+    return contador
+
+# 4. llamar la funcion y guardar el resultado
+Total = contar_titulos(Videoteca, Calificacion, Año_limite)
+
+# 5. mostrar los resultados
+print("Videoteca Digital")
+print("Calificacion minima:", Calificacion)
+print("Año limite:", Año_limite)
+print("Total de peliculas:", Total)
